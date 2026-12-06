@@ -1,0 +1,28 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+}
+.parentbox{
+display: flex;
+justify-content: space-between;
+background-color: aquamarine;
+justify-content: flex-start;
+gap: 50px;
+height: 100vh;
+}
+.box1{
+width: 200px;
+height: 200px;
+background: cyan;
+}
+.box2{
+width: 200px;
+height: 200px;
+background: hotpink;
+}
+.box3{
+width: 200px;
+height: 200px;
+background: blue;
+}
